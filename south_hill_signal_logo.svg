@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <style>
+      .text-black {
+        fill: #000000;
+        font-family: Montserrat, Roboto, Helvetica, Arial, sans-serif;
+        font-weight: 800;
+      }
+      .text-azure {
+        fill: #0091FF;
+        font-family: Montserrat, Roboto, Helvetica, Arial, sans-serif;
+        font-weight: 800;
+      }
+      .text-small {
+        fill: #0B2447;
+        font-family: Montserrat, Roboto, Helvetica, Arial, sans-serif;
+        font-weight: 700;
+        font-size: 21px;
+        letter-spacing: 4px;
+      }
+      .shape-black {
+        fill: #000000;
+      }
+      .shape-azure {
+        fill: #0091FF;
+      }
+    </style>
+  </defs>
+
+  <!-- Background (Optional: remove or change to transparent if needed) -->
+  <rect width="100%" height="100%" fill="#ffffff" />
+
+  <!-- Variable Width Signal Envelope Shapes -->
+  <g transform="translate(0, -10)">
+    
+    <!-- Secondary azure Wave (Drawn first so the valley tucks perfectly behind the black curve) -->
+    <!-- This shape starts thin in the valley, swells at the main peak, tapers slightly at the shoulder, and finishes thin -->
+    <path class="shape-azure" 
+          d="M 320 205
+             C 360 250, 410 75, 460 75 
+             C 490 75, 520 155, 555 155 
+             C 590 155, 620 240, 690 240 
+             C 620 238, 590 140, 555 140 
+             C 515 140, 485 58, 460 58 
+             C 405 58, 350 160, 320 203 Z" />
+
+    <!-- Primary black Wave (Drawn second to sit on top) -->
+    <!-- This shape starts thin at the far left edge, thickens heavily at the sharp peak, and tapers to a fine point in the valley -->
+    <path class="shape-black" 
+          d="M 140 240 
+             C 220 240, 260 100, 310 100 
+             C 330 100, 360 215, 430 215 
+             C 370 210, 340 85, 310 85 
+             C 255 85, 210 238, 140 238 Z" />
+  </g>
+
+  <!-- Typography -->
+  <g text-anchor="middle" transform="translate(410, 0)">
+    <text class="text-black" y="305" font-size="90" letter-spacing="6">SOUTH HILL</text>
+    <text class="text-azure" y="395" font-size="90" letter-spacing="6">SIGNAL</text>
+  </g>
+</svg>
